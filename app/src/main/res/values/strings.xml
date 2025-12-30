@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">KIITGradeX</string>
+    <string name="gpa_cgpa_predictor">GPA / CGPA Predictor</string>
+    <string name="calculate_gpa_cgpa">Calculate GPA / CGPA</string>
+    <string name="total_credits">Total Credits</string>
+    <string name="total_grade_points">Total Grade Points</string>
+    <string name="number_of_subjects">Number of Subjects</string>
+    <string name="previous_cgpa_optional">Previous CGPA (optional)</string>
+    <string name="gpa_cgpa_predictor1">GPA / CGPA Predictor</string>
+    <string name="s">GPA / CGPA Predictor</string>
+    <string name="todo">TODO</string>
+    <string name="total_grade_pointsx">Total Grade Points</string>
+    <string name="x">Number of Subjects</string>
+    <string name="total_creditsx">Total Credits</string>
+    <string name="previous_cgpa_optionals">Previous CGPA (optional)</string>
+    <string name="calculate_gpa_cgpac">Calculate GPA / CGPA</string>
+</resources>
